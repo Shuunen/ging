@@ -7,7 +7,7 @@ import App from './app.vue'
 import './assets/styles.css'
 import { vuetify } from './plugins/vuetify.plugin'
 import './plugins/webfont.plugin'
-import './register-service-worker'
+import { setupPwa } from './pwa'
 
 const app = createApp(App)
 
@@ -30,3 +30,5 @@ app.use(
 )
 
 app.mount('#app')
+
+setupPwa()
