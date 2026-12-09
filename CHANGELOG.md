@@ -14,6 +14,7 @@ All notable changes to this project are documented here.
 
 ### Changed
 
+- Update `@octokit/types` to 19
 - Generate the app icons from the logo with `build:assets`
 - Stop reporting the compressed size of the files at build time
 - Move the dev port to 5102 to follow the port scheme
